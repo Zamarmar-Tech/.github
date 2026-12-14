@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./logo.svg" alt="Zamarmar Studio Logo" width="400px" />
+<img src="./logo.png" alt="Zamarmar Studio Logo" width="400px" />
 
 ### Creative vision. Engineering precision.
 
@@ -60,7 +60,7 @@ Looking for a partner for a distinctive brand experience, motion or 3D productio
 ---
 <div align="center">
 
-<img src="./logo.svg" alt="Zamarmar Studio Logo" width="200px" />
+<img src="./logo.png" alt="Zamarmar Studio Logo" width="200px" />
   
 Creative & Development Agency · Serving clients worldwide
 </div>
