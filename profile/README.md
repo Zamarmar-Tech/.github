@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./logo.svg" alt="Zamarmar Design Logo" width="400px" />
+<img src="./logo.svg" alt="Zamarmar Studio Logo" width="400px" />
 
 ### Creative vision. Engineering precision.
 
 **A premium creative and software development agency building exceptional digital products and experiences for clients worldwide.**
 
-[Website](https://zamarmardesign.com) · [GitHub](https://github.com/Zamarmar-Tech)
+[Website](https://zamarmarstudio.com) · [GitHub](https://github.com/Zamarmar-Tech)
 
 </div>
 
@@ -14,7 +14,7 @@
 
 ## Where creativity meets technology
 
-At **Zamarmar Design**, we combine imaginative design with rigorous engineering to create digital work that looks remarkable and performs with purpose.
+At **Zamarmar Studio**, we combine imaginative design with rigorous engineering to create digital work that looks remarkable and performs with purpose.
 
 We are a **hybrid creative and development agency**, bringing together high-end visual production, bespoke software development, immersive web experiences, and original digital products. From early concepts to production-ready solutions, our approach is thoughtful, collaborative, and detail-driven.
 
@@ -55,12 +55,12 @@ Alongside our client services, we build and explore our own software products ac
 
 Looking for a partner for a distinctive brand experience, motion or 3D production, custom software platform, or ambitious digital product?
 
-**Explore our work and get in touch:** [zamarmardesign.com](https://zamarmardesign.com)
+**Explore our work and get in touch:** [zamarmarstudio.com](https://zamarmarstudio.com)
 
 ---
 <div align="center">
 
-<img src="./logo.svg" alt="Zamarmar Design Logo" width="200px" />
+<img src="./logo.svg" alt="Zamarmar Studio Logo" width="200px" />
   
 Creative & Development Agency · Serving clients worldwide
 </div>
